@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.env
+*.sqlite3
+.DS_Store
+data/**/*.csv
+large_sensitive_dataset.csv
+sample_sensitive.csv
